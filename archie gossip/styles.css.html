@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Archie Gossip</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <h1 class="brand">Archie Gossip</h1>
+    <p class="tagline">Because secrets never stay secret...</p>
+  </header>
+
+  <!-- Breaking News Ticker -->
+  <div class="ticker">
+    <div class="ticker-wrap">
+      <div class="ticker-move">
+        <span>Spotted: Who left the club at 3am? &nbsp;•&nbsp;</span>
+        <span>Rumor alert: A new secret romance is heating up &nbsp;•&nbsp;</span>
+        <span>Exclusive: Fashion week scandal on the runway &nbsp;•&nbsp;</span>
+        <span>OMG moment: A feud spills onto social media &nbsp;•&nbsp;</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Hero / Featured Story -->
+  <section class="hero">
+    <h2>Spotted: Last night’s mystery in the city...</h2>
+    <p>A certain someone left the club at 3am — and we’ve got the whispers.</p>
+    <a href="#" class="btn">Read the Full Story</a>
+  </section>
+
+  <!-- Feed -->
+  <main class="feed">
+    <h2>Latest Rumors</h2>
+
+    <article class="post">
+      <h3><a href="#">Rumor #1: Secret romance revealed?</a></h3>
+      <p>Sparks are flying between two unlikely people. Sources say it’s more than friendship... <a href="#">Read more</a></p>
+    </article>
+
+    <article class="post">
+      <h3><a href="#">Rumor #2: Fashion week shocker</a></h3>
+      <p>A wardrobe malfunction or a statement? You decide. <a href="#">Read more</a></p>
+    </article>
+
+    <article class="post">
+      <h3><a href="#">Rumor #3: A rivalry heating up</a></h3>
+      <p>Clashing egos, social media shade, and receipts to prove it. <a href="#">Read more</a></p>
+    </article>
+  </main>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h4>Most Read</h4>
+    <ul>
+      <li><a href="#">The night that started it all</a></li>
+      <li><a href="#">Top 5 OMG moments</a></li>
+      <li><a href="#">Secrets from uptown</a></li>
+    </ul>
+
+    <h4>Submit a Tip</h4>
+    <a href="mailto:tips@archiegossip.example?subject=New%20Gossip%20Tip&body=Hi%20Archie%20Gossip,%0D%0A%0D%0AI%20have%20a%20story%20to%20share..."
+       class="btn">Send Us Gossip</a>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Archie Gossip — You know you love me. XOXO</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
